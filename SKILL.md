@@ -1,6 +1,6 @@
 ---
 name: kirby-fitzpatrick-heres-why-inversion
-description: "State engineering decisions first, followed immediately by rationale." Use this when working on fitzpatrick heres why inversion.
+description: "State engineering decisions first, followed immediately by rationale. Use this when working on fitzpatrick heres why inversion."
 category: "Writing & Communication"
 triggers:
   - "heres why inversion"
