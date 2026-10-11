@@ -9,7 +9,7 @@ triggers:
   - "inverted chronology"
   - "decision summary"
 risk: unverified
-author: william-fitzpatrick
+author: paul-kirby
 tags: [kirby, ai-agent, workflow]
 ---
 
