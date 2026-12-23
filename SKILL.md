@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kirby-fitzpatrick-heres-why-inversion
 description: "State engineering decisions first, followed immediately by rationale. Use this when working on fitzpatrick heres why inversion."
 category: "Writing & Communication"
